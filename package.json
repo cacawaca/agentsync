@@ -1,0 +1,38 @@
+{
+  "name": "agentsync",
+  "version": "0.1.0",
+  "description": "One file of instructions for all your AI coding tools: generates CLAUDE.md, AGENTS.md, GEMINI.md, Copilot and Cursor rules, and never overwrites what you wrote by hand.",
+  "type": "module",
+  "bin": {
+    "agentsync": "bin/agentsync.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "agents-md",
+    "claude-md",
+    "cursor-rules",
+    "copilot-instructions",
+    "gemini-cli",
+    "codex",
+    "claude-code",
+    "ai-agents",
+    "sync",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/agentsync.git"
+  }
+}
